@@ -38,3 +38,7 @@ cd desktop && ./build.sh
 ## 许可
 
 MIT。桌面壳依赖 go-webview2（MIT），见 NOTICE。
+
+## 致谢
+
+感谢张延盛、王研参与测试与反馈。
