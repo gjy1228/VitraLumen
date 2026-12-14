@@ -1,0 +1,6 @@
+VitraLumen - Copyright (c) 2026 gao, MIT License (see LICENSE).
+
+Third-party: desktop shell uses github.com/jchv/go-webview2 (MIT License,
+Copyright jchv) and golang.org/x/sys (BSD-3-Clause). Dependencies are
+fetched by the Go toolchain at build time, not redistributed here.
+All application code, shaders and artwork in this repository are original.
